@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f9fafc;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: white;
+}
+
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.logo {
+    color: #4f46e5;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #e5e7eb;
+}
+
+.primary {
+    background: #4f46e5;
+    color: white;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 80px;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-img img {
+    width: 400px;
+}
+
+/* Features */
+.features {
+    text-align: center;
+    padding: 60px;
+}
+
+.feature-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* Pricing */
+.pricing {
+    text-align: center;
+    padding: 60px;
+}
+
+.price-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.price-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 220px;
+}
+
+.price-card.active {
+    border: 2px solid #4f46e5;
+}
+
+.price {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+    color: white;
+}
